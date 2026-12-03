@@ -60,7 +60,7 @@ a Linux 6.12 LTS kernel security module written in C.
 Repositories I've granted Arena.ai connection access to:
 
 - [**nexus-engine**](https://github.com/Shatoshinakamoto/nexus-engine) — connected via my **Vercel** account. Its documentation site deploys automatically from `main` as **nexus-engine-docs** → [nexus-engine-docs-sigma.vercel.app](https://nexus-engine-docs-sigma.vercel.app)
-
+- **P2P-AI** - connected via my **Vercel** account. Its documentation site deploys automatically from `main` as **P2P-AI-docs** → [https://p2p-ai-docs.vercel.app/api/index.html](https://p2p-ai-docs.vercel.app/api/index.html)
 ---
 
 ## 🎭 Persona & Philosophy
